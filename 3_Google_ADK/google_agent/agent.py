@@ -3,7 +3,7 @@ from google.adk.tools.google_search_tool import google_search
 
 print("inside agent")
 root_agent= Agent(
-    model= 'gemini-3.8-flash',
+    model= 'gemini-3.5-flash',
     name = 'root_agent',
     description="A helpful assistant that can search the web.",
     instruction=(

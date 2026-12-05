@@ -1,2 +1,3 @@
 python-dotenv
 google_search
+langchain-tavily

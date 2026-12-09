@@ -1,8 +1,4 @@
 
-Requirements
-Install google-adk[mcp] in your system by running command "pip install "google-adk[mcp]"
-veriy 
-
 # Google MCP – AI Agent Setup and Execution
 
 This project demonstrates how to create, configure, and run AI agents using **Google Agent Development Kit (ADK)**. It also explains how to integrate OpenAI models using LiteLLM instead of the default Gemini models.
@@ -15,8 +11,9 @@ Make sure you have the following installed:
 - pip (Python package manager)
 - nodejs installed 
 - Install google-adk mcp
+- Install mcp
 - Google AI Studio API key (for Gemini models)
-- 
+- Generate GITHUB_Token and copy it in .env folder
 
 Verify your Python installation:
 
@@ -66,8 +63,21 @@ Verify the ADK installation:
 ```bash
 adk --version
 ```
+## 4. Install MCP
 
-## 4. Install nodejs
+Install MCP
+
+```bash
+pip install mcp
+```
+
+Verify the ADK installation:
+
+```bash
+adk --version
+```
+
+## 5. Install nodejs
 
 Install Google Agent Development Kit:
 
@@ -80,3 +90,12 @@ Verify the ADK installation:
 ```bash
 adk --version
 ```
+
+## 5. Run the MCP agent
+
+We can check what all tool access does the agent has:
+It should show tools related to file systems and the Github. 
+![alt text](<Screenshot From 2026-12-09 07-39-41.png>)
+
+We can check which repos under my github account has maximum commit:
+![alt text](<Screenshot From 2026-12-09 07-41-37.png>)

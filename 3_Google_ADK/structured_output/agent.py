@@ -17,4 +17,5 @@ root_agent=Agent(
     instruction="Read the student's message and extract their details."
                 "If something is not mentioned, leave it empty. Never guess",
     output_schema=Enquiry,
+    output_key ='enquiry'
 )
